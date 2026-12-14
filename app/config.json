@@ -1,0 +1,15 @@
+{
+  "name": "BRAHIM BENABI",
+  "title": "BRAHIM BENABI — Chauffeur Professionnel & Gestionnaire de Parc",
+  "description": "18 ans d'expérience dans la conduite professionnelle, la gestion de flottes et l'optimisation logistique.",
+  "role": "Chauffeur Professionnel",
+  "disciplines": ["Gestionnaire de Parc", "Optimisation Logistique", "Conduite Professionnelle"],
+  "url": "https://benabiconsulting.com",
+  "contact": {
+    "email": "benabiconsultingdocs@hotmail.com",
+    "phone": "+212 63 226 1673",
+    "location": "Région Rabat - Casablanca"
+  },
+  "repo": "https://github.com/HamishMW/portfolio",
+  "ascii": "__  __  __\n\u005C \u005C \u005C \u005C \u005C\u2215\n \u005C \u005C\u2215\u005C \u005C\n  \u005C\u2215  \u005C\u2215\n"
+}

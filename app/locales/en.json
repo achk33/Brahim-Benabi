@@ -1,0 +1,81 @@
+{
+  "hero": {
+    "title": "Professional Driver & Fleet Manager",
+    "subtitle": "18 years of experience in secure transport of people and goods. Specialized in fleet management, cost optimization, and logistics planning. Based in the Rabat-Casablanca region.",
+    "cta_cv": "Download my CV",
+    "cta_contact": "Contact me",
+    "scroll_hint": "Scroll to experience"
+  },
+  "nav": {
+    "experiences": "Experience",
+    "details": "Details",
+    "skills": "Skills",
+    "contact": "Contact"
+  },
+  "experiences": {
+    "title": "Experience",
+    "items": [
+      {
+        "period": "2025 - Present",
+        "role": "Fleet Manager",
+        "company": "Substancium SA",
+        "description": "Fleet and vehicle maintenance, route planning, secure transport of people/goods, administrative follow-up (insurance, technical inspections)."
+      },
+      {
+        "period": "2014 - 2019",
+        "role": "Driver & Logistics Manager",
+        "company": "Domic SA",
+        "description": "Daily fleet management, organizing internal department travel, secure transport of confidential documents."
+      },
+      {
+        "period": "2022 - 2023",
+        "role": "Heavy Vehicle / Utility Driver",
+        "company": "GCR",
+        "description": "Heavy vehicle driving, long-distance route planning, fuel management and preventive maintenance."
+      }
+    ]
+  },
+  "about": {
+    "title": "About me",
+    "paragraph": "Passionate about automotive and logistics, I bring 18 years of experience to safety and efficiency. From heavy truck driving to full fleet management, I ensure rigorous follow-up and absolute discretion for my clients and collaborators.",
+    "cta": "Contact me"
+  },
+  "skills": {
+    "title": "Skills",
+    "description": "Professional skills, languages, and training in driving and logistics management.",
+    "keys_title": "Key Skills",
+    "keys": [
+      "Fleet management (technical follow-up, cost optimization)",
+      "Professional driving (light / utility vehicles, license B)",
+      "Maintenance & safety (technical inspection, basic diagnostics)",
+      "Logistics (trip management, time optimization)",
+      "Interpersonal (customer service, discretion, professional appearance)"
+    ],
+    "lang_title": "Languages & Education",
+    "languages_label": "Languages",
+    "languages": [
+      "Arabic (Native)",
+      "Amazigh (Native)",
+      "French (Read, written, spoken)",
+      "English (Read, written, spoken)"
+    ],
+    "education_label": "Education",
+    "education": [
+      "High School Level - BAC (2004)",
+      "Driving License B (2007)"
+    ]
+  },
+  "contact": {
+    "title": "Contact",
+    "intro": "For any inquiries, contact me directly on WhatsApp or by email.",
+    "whatsapp": "Chat on WhatsApp",
+    "email": "Send an Email",
+    "phone_label": "Phone",
+    "email_label": "Email",
+    "meta_description": "Contact Ibrahym Benabi on WhatsApp or by email."
+  },
+  "footer": {
+    "copyright": "© 2026 Ibrahym Benabi.",
+    "credit": "Thoughtfully created"
+  }
+}

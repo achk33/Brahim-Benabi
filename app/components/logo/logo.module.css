@@ -1,0 +1,9 @@
+@layer components {
+  .logo {
+    display: block;
+    width: auto;
+    height: 36px;
+    object-fit: contain;
+    flex: 0 0 auto;
+  }
+}

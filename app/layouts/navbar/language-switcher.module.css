@@ -1,0 +1,61 @@
+@layer layout {
+  .switcher {
+    position: fixed;
+    z-index: var(--zIndex4);
+    top: var(--spaceOuter);
+    inset-inline-end: calc(var(--spaceOuter) + 72px);
+    display: flex;
+    align-items: center;
+    gap: var(--spaceXS);
+    height: var(--space2XL);
+    padding: 0 var(--spaceS);
+    color: var(--textBody);
+    background: color-mix(in lab, var(--background) 86%, transparent);
+    border: 1px solid color-mix(in lab, var(--text) 20%, transparent);
+    border-radius: 4px;
+
+    @media (max-width: 767px), (--mediaMobileLS) {
+      &:not([data-mobile='true']) {
+        display: none;
+      }
+    }
+
+    &[data-mobile='true'] {
+      top: unset;
+      inset-inline-end: calc(var(--spaceOuter) + 72px);
+      bottom: calc(var(--spaceXL) - var(--spaceXS));
+    }
+
+    &:focus-within {
+      outline: 4px solid var(--text);
+      outline-offset: 4px;
+    }
+  }
+
+  .globe {
+    width: 20px;
+    height: 20px;
+    flex: 0 0 auto;
+    stroke: currentColor;
+    stroke-width: 1.5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  .select {
+    max-width: 100px;
+    min-width: 44px;
+    height: 44px;
+    padding: 0;
+    color: inherit;
+    background: transparent;
+    border: 0;
+    font: inherit;
+    cursor: pointer;
+    box-sizing: border-box;
+
+    &:focus {
+      outline: none;
+    }
+  }
+}

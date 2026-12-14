@@ -1,0 +1,26 @@
+@layer components {
+  .section {
+    padding-inline-end: var(--space5XL);
+    padding-inline-start: calc(var(--space4XL) * 2);
+
+    &:focus {
+      outline: none;
+    }
+
+    @media (min-width: 2080px) {
+      padding-inline-start: var(--space5XL);
+    }
+
+    @media (--mediaTablet) {
+      padding-inline-start: calc(var(--space4XL) + var(--space3XL));
+    }
+
+    @media (max-width: 767px), (--mediaMobileLS) {
+      padding-inline: var(--spaceOuter);
+    }
+
+    @media (max-width: 820px) and (max-height: 420px) {
+      padding-inline: var(--space4XL);
+    }
+  }
+}

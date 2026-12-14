@@ -1,0 +1,33 @@
+.competences {
+  width: 100%;
+}
+
+.content {
+  width: 100%;
+}
+
+.groups {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space3XL);
+  align-items: start;
+
+  @media (--mediaTablet) {
+    grid-template-columns: 1fr;
+    gap: var(--space2XL);
+  }
+}
+
+.group {
+  width: 100%;
+  min-width: 0;
+
+  :global(html[dir='rtl']) & {
+    text-align: right;
+  }
+}
+
+.subheading {
+  margin-top: var(--spaceL);
+  margin-bottom: var(--spaceS);
+}

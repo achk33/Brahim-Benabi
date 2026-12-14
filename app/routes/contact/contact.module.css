@@ -1,0 +1,120 @@
+.contact {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  width: 100%;
+  padding-top: var(--space3XL);
+  padding-bottom: var(--spaceL);
+
+  @media (--mediaMobile) {
+    min-height: 100svh;
+    padding-top: var(--space2XL);
+  }
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  max-width: var(--maxWidthL);
+  padding: var(--space4XL) 0;
+  text-align: center;
+
+  @media (--mediaMobile) {
+    padding: var(--space2XL) 0;
+  }
+}
+
+.title {
+  margin-bottom: var(--spaceL);
+}
+
+.divider {
+  margin-bottom: var(--spaceXL);
+}
+
+.intro {
+  margin-bottom: var(--space2XL);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--spaceL);
+  width: 100%;
+
+  @media (--mediaMobile) {
+    flex-direction: column;
+    align-items: center;
+    gap: var(--spaceM);
+  }
+}
+
+.action {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1 1 260px;
+  max-width: 360px;
+  min-height: 72px;
+  padding: var(--spaceM) var(--spaceXL);
+  border: 1px solid transparent;
+  border-radius: 6px;
+  font-size: var(--fontSizeBodyM);
+  font-weight: var(--fontWeightMedium);
+  text-align: center;
+  text-decoration: none;
+  transition:
+    transform var(--durationS) var(--bezierFastoutSlowin),
+    background-color var(--durationS) var(--bezierFastoutSlowin);
+
+  &:hover {
+    transform: translateY(-2px);
+  }
+
+  @media (--mediaReduceMotion) {
+    transition: background-color var(--durationS) var(--bezierFastoutSlowin);
+
+    &:hover {
+      transform: none;
+    }
+  }
+
+  @media (--mediaMobile) {
+    flex: none;
+    width: 100%;
+  }
+}
+
+.whatsapp {
+  background-color: #25d366;
+  color: #10231a;
+
+  &:hover {
+    background-color: #2be070;
+  }
+}
+
+.email {
+  background-color: var(--primary);
+  color: var(--background);
+
+  &:hover {
+    background-color: color-mix(in lab, var(--primary) 88%, var(--white));
+  }
+}
+
+.details {
+  display: grid;
+  gap: var(--spaceS);
+  margin-top: var(--space2XL);
+  overflow-wrap: anywhere;
+
+  & p {
+    margin: 0;
+    overflow-wrap: anywhere;
+  }
+}

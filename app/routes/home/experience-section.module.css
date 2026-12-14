@@ -1,0 +1,73 @@
+.experience {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-top: var(--space5XL);
+  padding-bottom: var(--space5XL);
+}
+
+.content {
+  max-width: var(--maxWidthL);
+  width: 100%;
+}
+
+.title {
+  margin-bottom: var(--spaceL);
+}
+
+.title,
+.entry {
+  opacity: 0;
+  transition: opacity var(--durationXL) var(--bezierFastoutSlowin);
+
+  &[data-visible='true'] {
+    opacity: 1;
+  }
+}
+
+.divider {
+  margin-bottom: var(--space3XL);
+}
+
+.list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space2XL);
+
+  @media (--mediaTablet) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--spaceXL);
+  }
+
+  @media (max-width: 767px) {
+    grid-template-columns: 1fr;
+    gap: var(--spaceXL);
+  }
+}
+
+.entry {
+  transition-delay: var(--durationS);
+  min-width: 0;
+  overflow-wrap: anywhere;
+
+  :global(html[dir='rtl']) & {
+    text-align: right;
+  }
+}
+
+.year {
+  margin-bottom: var(--spaceM);
+}
+
+.role {
+  margin-bottom: var(--spaceS);
+}
+
+.company {
+  margin-bottom: var(--spaceL);
+}
+
+.description {
+  line-height: var(--lineHeightBody);
+}

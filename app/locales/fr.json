@@ -1,0 +1,81 @@
+{
+  "hero": {
+    "title": "Chauffeur professionnel & gestionnaire de parc automobile",
+    "subtitle": "18 ans d'expérience dans le transport sécurisé de personnes et de biens. Spécialisé dans la gestion de flottes, l'optimisation des coûts et la planification logistique. Basé dans la région Rabat-Casablanca.",
+    "cta_cv": "Télécharger mon CV",
+    "cta_contact": "Me contacter",
+    "scroll_hint": "Défiler jusqu'aux expériences"
+  },
+  "nav": {
+    "experiences": "Expériences",
+    "details": "Détails",
+    "skills": "Compétences",
+    "contact": "Contact"
+  },
+  "experiences": {
+    "title": "Expériences",
+    "items": [
+      {
+        "period": "2025 - Présent",
+        "role": "Gestionnaire de Parc Automobile",
+        "company": "Substancium SA",
+        "description": "Gestion et entretien d'un parc de véhicules, planification des trajets, transport sécurisé de personnes/biens, et suivi administratif (assurance, visites techniques)."
+      },
+      {
+        "period": "2014 - 2019",
+        "role": "Chauffeur & Responsable Logistique",
+        "company": "Domic SA",
+        "description": "Gestion quotidienne du parc automobile, organisation des déplacements des services internes, et transport de documents confidentiels."
+      },
+      {
+        "period": "2022 - 2023",
+        "role": "Chauffeur Poids Lourds / Utilitaire",
+        "company": "GCR",
+        "description": "Conduite de poids lourds, planification d'itinéraires longue distance, et gestion du carburant et de la maintenance préventive."
+      }
+    ]
+  },
+  "about": {
+    "title": "À propos de moi",
+    "paragraph": "Passionné par l'automobile et la logistique, je mets 18 ans d'expérience au service de la sécurité et de l'efficacité. De la conduite de poids lourds à la gestion complète d'un parc automobile, j'assure un suivi rigoureux et une discrétion absolue pour mes clients et collaborateurs.",
+    "cta": "Me contacter"
+  },
+  "skills": {
+    "title": "Compétences",
+    "description": "Compétences professionnelles, langues et formation en conduite et gestion logistique.",
+    "keys_title": "Compétences Clés",
+    "keys": [
+      "Gestion de parc automobile (Suivi technique, optimisation des coûts)",
+      "Conduite professionnelle (Véhicule léger, Utilitaires, Permis B)",
+      "Maintenance & Sécurité (Contrôle technique, diagnostic simple)",
+      "Logistique (Gestion des trajets, optimisation des temps)",
+      "Relationnel (Service client, discrétion, présentation professionnelle)"
+    ],
+    "lang_title": "Langues & Formation",
+    "languages_label": "Langues",
+    "languages": [
+      "Arabe (Maternel)",
+      "Amazigh (Maternel)",
+      "Français (Lu, écrit, parlé)",
+      "Anglais (Lu, écrit, parlé)"
+    ],
+    "education_label": "Formation",
+    "education": [
+      "Niveau BAC (2004)",
+      "Permis B (2007)"
+    ]
+  },
+  "contact": {
+    "title": "Contact",
+    "intro": "Pour toute demande, contactez-moi directement par WhatsApp ou par e-mail.",
+    "whatsapp": "Discuter sur WhatsApp",
+    "email": "Envoyer un Email",
+    "phone_label": "Téléphone",
+    "email_label": "Email",
+    "meta_description": "Contactez Ibrahym Benabi par WhatsApp ou par e-mail."
+  },
+  "footer": {
+    "copyright": "© 2026 Ibrahym Benabi.",
+    "credit": "Créé avec soin"
+  }
+}
